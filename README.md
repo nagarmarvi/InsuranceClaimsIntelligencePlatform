@@ -1,2 +1,2 @@
-# InsuranceClaimsIntelligencePlatform
+# Insurance ClaimsIntelligence Platform
 
